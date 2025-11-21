@@ -1,0 +1,14 @@
+C:\Users\PC\source\repos\Prediction\Prediction\bin\Debug\net8.0\Prediction.exe
+C:\Users\PC\source\repos\Prediction\Prediction\bin\Debug\net8.0\Prediction.deps.json
+C:\Users\PC\source\repos\Prediction\Prediction\bin\Debug\net8.0\Prediction.runtimeconfig.json
+C:\Users\PC\source\repos\Prediction\Prediction\bin\Debug\net8.0\Prediction.dll
+C:\Users\PC\source\repos\Prediction\Prediction\bin\Debug\net8.0\Prediction.pdb
+C:\Users\PC\source\repos\Prediction\Prediction\obj\Debug\net8.0\Prediction.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\source\repos\Prediction\Prediction\obj\Debug\net8.0\Prediction.AssemblyInfoInputs.cache
+C:\Users\PC\source\repos\Prediction\Prediction\obj\Debug\net8.0\Prediction.AssemblyInfo.cs
+C:\Users\PC\source\repos\Prediction\Prediction\obj\Debug\net8.0\Prediction.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\Prediction\Prediction\obj\Debug\net8.0\Prediction.dll
+C:\Users\PC\source\repos\Prediction\Prediction\obj\Debug\net8.0\refint\Prediction.dll
+C:\Users\PC\source\repos\Prediction\Prediction\obj\Debug\net8.0\Prediction.pdb
+C:\Users\PC\source\repos\Prediction\Prediction\obj\Debug\net8.0\Prediction.genruntimeconfig.cache
+C:\Users\PC\source\repos\Prediction\Prediction\obj\Debug\net8.0\ref\Prediction.dll
